@@ -33,3 +33,14 @@ curl -v -X PUT http://localhost:8080/sensores/estufa-1313-s1 \
   -H "Content-Type: application/json" \
   -d '{"tipo":"umidade","leitura":61.2}'
 ```
+
+## Testes e CI (Lab 2)
+
+`test_app.py` tem 7 testes com pytest: valida o `aluno_id` (aluno-1313) no código, no `/health` e no header `X-Aluno-Id`, além dos erros 400 e 404.
+
+O workflow `.github/workflows/ci.yml` roda os testes no GitHub Actions a cada push na `main`. Se algum teste falha, o CI fica vermelho e o código quebrado não segue adiante.
+
+```bash
+pip install -r requirements.txt
+pytest -v
+```
