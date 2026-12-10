@@ -3,8 +3,8 @@ import pytest
 
 from app import ALUNO_ID, SERVICO, app
 
-# ERRO PROPOSITAL: o certo e aluno-1313
-ALUNO_ID_ESPERADO = "aluno-0000"
+# Identificacao do aluno definida pela docencia
+ALUNO_ID_ESPERADO = "aluno-1313"
 
 
 @pytest.fixture
